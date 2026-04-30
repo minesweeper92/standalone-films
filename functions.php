@@ -15,3 +15,4 @@ require_once SF_THEME_DIR . '/inc/theme-setup.php';
 require_once SF_THEME_DIR . '/inc/enqueue.php';
 require_once SF_THEME_DIR . '/inc/post-types.php';
 require_once SF_THEME_DIR . '/inc/template-helpers.php';
+require_once SF_THEME_DIR . '/inc/theme-activation.php';
