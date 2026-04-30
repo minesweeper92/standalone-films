@@ -6,9 +6,9 @@ get_header(); ?>
 
 <section class="sf-section sf-section--hero-page">
 	<div class="sf-container">
-		<p class="sf-eyebrow">What we do</p>
-		<h1 class="sf-page-title sf-page-title--xl">Four formats. End to end.</h1>
-		<p class="sf-page-lede">From the first idea to final delivery, Standalone Films develops, produces, and finishes work across four formats — each with its own craft, its own audience, and its own ambitions.</p>
+		<p class="sf-eyebrow" data-sf-fade><span class="sf-eyebrow__bullet"></span> What we do</p>
+		<h1 class="sf-page-title sf-page-title--xl" data-sf-words>Four formats. End to end.</h1>
+		<p class="sf-page-lede" data-sf-fade>From the first idea to final delivery, Standalone Films develops, produces, and finishes work across four formats — each with its own craft, its own audience, and its own ambitions.</p>
 	</div>
 </section>
 
@@ -62,7 +62,7 @@ get_header(); ?>
 			],
 		];
 		foreach ( $services as $s ) : ?>
-			<article class="sf-service-row">
+			<article class="sf-service-row" data-sf-fade>
 				<div class="sf-service-row__left">
 					<span class="sf-service-row__num"><?php echo esc_html( $s['num'] ); ?></span>
 					<h2 class="sf-service-row__title"><?php echo esc_html( $s['title'] ); ?></h2>
@@ -82,9 +82,13 @@ get_header(); ?>
 
 <section class="sf-section sf-section--cta">
 	<div class="sf-container">
-		<h2 class="sf-cta__title">Have a project in mind?</h2>
-		<p class="sf-cta__desc">Tell us what you're trying to make. We'll tell you whether we're the right partner.</p>
-		<a class="sf-btn sf-btn--primary sf-btn--lg" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Start the conversation</a>
+		<p class="sf-eyebrow" data-sf-fade><span class="sf-eyebrow__bullet"></span> Ready to make something?</p>
+		<h2 class="sf-cta__title" data-sf-words>Have a project in mind?</h2>
+		<p class="sf-cta__desc" data-sf-fade>Tell us what you're trying to make. We'll tell you whether we're the right partner.</p>
+		<a class="sf-btn sf-btn--inverse sf-btn--lg" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>" data-sf-fade>
+			<span>Start the conversation</span>
+			<svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg>
+		</a>
 	</div>
 </section>
 
