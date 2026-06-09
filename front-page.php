@@ -4,7 +4,7 @@
  */
 get_header();
 
-$hero_video = 'https://assets.mixkit.co/videos/4828/4828-720.mp4';
+$hero_video = 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4';
 $hero_poster = 'https://images.pexels.com/photos/1366919/pexels-photo-1366919.jpeg?auto=compress&cs=tinysrgb&w=1920';
 ?>
 
@@ -98,7 +98,7 @@ $hero_poster = 'https://images.pexels.com/photos/1366919/pexels-photo-1366919.jp
 
 		<div class="sf-showreel__frame" data-sf-showreel>
 			<video class="sf-showreel__video"
-				src="https://assets.mixkit.co/videos/22790/22790-720.mp4"
+				src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
 				poster="<?php echo esc_url( 'https://images.pexels.com/photos/1024967/pexels-photo-1024967.jpeg?auto=compress&cs=tinysrgb&w=1920' ); ?>"
 				muted loop playsinline preload="none"></video>
 			<button class="sf-showreel__play" type="button" aria-label="Play reel">

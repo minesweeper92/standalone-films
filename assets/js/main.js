@@ -224,6 +224,23 @@
 				}
 			);
 		});
+
+		// Services list — staggered entrance
+		const serviceItems = document.querySelectorAll('[data-sf-service-item]');
+		if (serviceItems.length) {
+			gsap.fromTo(serviceItems,
+				{ opacity: 0, y: 40 },
+				{
+					opacity: 1, y: 0,
+					duration: 0.65, ease: 'power3.out',
+					stagger: 0.12,
+					scrollTrigger: {
+						trigger: serviceItems[0].closest('[data-sf-services]') || serviceItems[0].closest('ul') || serviceItems[0],
+						start: 'top 82%',
+					},
+				}
+			);
+		}
 	} else {
 		// Reduced motion: just show the content
 		document.querySelectorAll('[data-sf-fade]').forEach(el => el.classList.add('is-revealed'));
@@ -352,10 +369,17 @@
 				v.muted = true;
 				reel.classList.remove('is-playing');
 			} else {
-				v.muted = false;
-				const p = v.play();
-				if (p && p.catch) p.catch(() => { v.muted = true; v.play(); });
-				reel.classList.add('is-playing');
+				const tryPlay = (muted) => {
+					v.muted = muted;
+					const p = v.play();
+					if (p instanceof Promise) {
+						p.then(() => reel.classList.add('is-playing'))
+						 .catch(() => { if (!muted) tryPlay(true); });
+					} else {
+						reel.classList.add('is-playing');
+					}
+				};
+				tryPlay(false);
 			}
 		});
 	}

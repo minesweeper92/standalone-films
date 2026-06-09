@@ -65,6 +65,6 @@ add_action( 'wp_head', function () {
 	echo '<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>' . "\n";
 	echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
 	echo '<link rel="dns-prefetch" href="https://cdn.jsdelivr.net">' . "\n";
-	echo '<link rel="dns-prefetch" href="https://assets.mixkit.co">' . "\n";
+	echo '<link rel="dns-prefetch" href="https://commondatastorage.googleapis.com">' . "\n";
 	echo '<link rel="dns-prefetch" href="https://images.pexels.com">' . "\n";
 }, 1 );
