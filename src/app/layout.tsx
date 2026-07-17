@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Anton, Caveat, Fraunces, Inter } from "next/font/google";
 import "./globals.css";
+import "./mobile-nav.css";
 import { Header } from "@/components/chrome/header";
 import { Footer } from "@/components/chrome/footer";
 import { Experience } from "@/components/effects/experience";
